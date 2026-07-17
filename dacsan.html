@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="light" data-bs-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Du lịch Trà Vinh — khám phá vùng đất ven biển đồng bằng sông Cửu Long với văn hoá Khmer đậm đà, thiên nhiên xanh mát và ẩm thực độc đáo." />
+  <meta name="theme-color" content="#0c2d48" />
+  
+  <!-- Open Graph / Facebook / Zalo -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Du lịch Trà Vinh · Khám Phá Vùng Đất Kỳ Diệu" />
+  <meta property="og:description" content="Du lịch Trà Vinh — khám phá vùng đất ven biển đồng bằng sông Cửu Long với văn hoá Khmer đậm đà, thiên nhiên xanh mát và ẩm thực độc đáo." />
+  <meta property="og:image" content="assets/images/header-bg.jpg" />
+
+  <title>Đặc sản Trà Vinh · Du lịch Trà Vinh</title>
+  
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌴</text></svg>" />
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,600;0,700;1,600;1,700&family=Be+Vietnam+Pro:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="assets/css/style.css?v=4" />
+</head>
+<body>
+
+<!-- Thanh tiến trình cuộn -->
+<div class="scroll-progress" id="scrollProgress"></div>
+
+
+<!-- ===== NAVBAR (Bootstrap) ===== -->
+<nav class="navbar navbar-expand-lg fixed-top" id="navbar">
+  <div class="container-fluid px-lg-4">
+    <a class="navbar-brand d-flex align-items-center gap-2" href="#top">
+      <span class="leaf">✈️</span> Du lịch Trà Vinh
+    </a>
+
+    <div class="d-flex align-items-center gap-2 order-lg-2">
+      <button class="btn-icon" id="themeToggle" type="button" aria-label="Chuyển chế độ sáng/tối">🌙</button>
+      <button class="navbar-toggler border-0 p-0" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Mở menu">
+        <span class="btn-icon"><i class="bi bi-list"></i></span>
+      </button>
+    </div>
+
+    <div class="collapse navbar-collapse order-lg-1" id="navMenu">
+      <ul class="navbar-nav ms-auto me-lg-3 gap-lg-1">
+        <li class="nav-item"><a class="nav-link" href="index.html">Giới thiệu</a></li>
+        <li class="nav-item"><a class="nav-link" href="diadanh.html">Địa danh</a></li>
+        <li class="nav-item"><a class="nav-link" href="dacsan.html">Đặc sản</a></li>
+        <li class="nav-item"><a class="nav-link" href="lehoi.html">Lễ hội</a></li>
+        <li class="nav-item"><a class="nav-link" href="bando.html">Bản đồ</a></li>
+        <li class="nav-item"><a class="nav-link" href="tour.html">Tour</a></li>
+        <li class="nav-item"><a class="nav-link" href="kehoach.html">Kế hoạch</a></li>
+        <li class="nav-item"><a class="nav-link" href="toi.html">Tài khoản</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- ===== HERO ===== -->
+<header class="hero hero-sm" id="top">
+  <div class="hero-bg" id="heroBg"></div>
+  <div class="hero-overlay"></div>
+  <div class="hero-content container">
+    <span class="hero-eyebrow">Hương vị</span>
+    <h1 class="hero-title">ĐẶC <span class="accent">SẢN</span></h1>
+    <p class="hero-subtitle">Những món quà quê mang đậm dấu ấn Khmer</p>
+  </div>
+</header>
+
+
+
+<!-- ===== ĐẶC SẢN ===== -->
+<section id="dacsan" class="section">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="section-tag">Hương vị</span>
+      <h2 class="section-title">Đặc sản <span class="accent">Trà Vinh</span></h2>
+      <p class="section-desc">Những món quà quê và ẩm thực mang đậm dấu ấn văn hoá Khmer.</p>
+    </div>
+    <div class="row g-4" id="grid-dacsan"></div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+  <div class="container">
+    <div class="row g-4 footer-top reveal">
+      <div class="col-lg-4 col-md-6 footer-about">
+        <div class="footer-brand">✈️ Du lịch <span class="accent">Trà Vinh</span></div>
+        <p class="mt-3">Du lịch Trà Vinh — khám phá vùng đất ven biển đồng bằng sông Cửu Long với văn hoá Khmer đậm đà, thiên nhiên xanh mát và ẩm thực độc đáo. Nơi giao thoa tuyệt đẹp giữa ba nền văn hoá Kinh — Khmer — Hoa.</p>
+        <div class="footer-social mt-4">
+          <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+          <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+          <a href="#" aria-label="Youtube"><i class="bi bi-youtube"></i></a>
+          <a href="#" aria-label="Tiktok"><i class="bi bi-tiktok"></i></a>
+        </div>
+      </div>
+      
+      <div class="col-lg-2 col-md-6 footer-links">
+        <h4 class="footer-title">Khám phá</h4>
+        <ul class="list-unstyled mt-3">
+          <li><a href="diadanh.html">Địa danh nổi bật</a></li>
+          <li><a href="dacsan.html">Đặc sản ẩm thực</a></li>
+          <li><a href="lehoi.html">Lễ hội văn hoá</a></li>
+          <li><a href="bando.html">Bản đồ du lịch</a></li>
+        </ul>
+      </div>
+
+      <div class="col-lg-2 col-md-6 footer-links">
+        <h4 class="footer-title">Thông tin</h4>
+        <ul class="list-unstyled mt-3">
+          <li><a href="kehoach.html">Kế hoạch du lịch</a></li>
+          <li><a href="#">Homestay & Khách sạn</a></li>
+          <li><a href="#">Liên hệ hỗ trợ</a></li>
+        </ul>
+      </div>
+
+      <div class="col-lg-4 col-md-6 footer-newsletter">
+        <h4 class="footer-title">Nhận cẩm nang miễn phí</h4>
+        <p class="mt-3">Đăng ký email để nhận ngay bộ cẩm nang du lịch Trà Vinh 2026 chi tiết nhất.</p>
+        <form class="newsletter-form mt-3 d-flex" onsubmit="event.preventDefault(); alert('Cảm ơn bạn đã đăng ký!');">
+          <input type="email" class="form-control" placeholder="Email của bạn..." required>
+          <button class="btn btn-primary" type="submit">Gửi</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="footer-bottom mt-5 reveal">
+      <div class="footer-divider"></div>
+      <div class="row align-items-center">
+        <div class="col-md-6 text-center text-md-start">
+          <p class="footer-note mb-0">© 2026 · Đồ án Thiết kế Web · Sinh viên thực hiện</p>
+        </div>
+        <div class="col-md-6 text-center text-md-end mt-3 mt-md-0">
+          <div class="footer-legal">
+            <a href="#">Chính sách bảo mật</a>
+            <span class="mx-2 text-muted">|</span>
+            <a href="#">Điều khoản sử dụng</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+
+<button class="fab top-btn" id="topBtn" type="button" aria-label="Lên đầu trang">
+  <i class="bi bi-arrow-up"></i>
+</button>
+
+<!-- Scripts -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/script.js"></script>
+</body>
+</html>
+

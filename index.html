@@ -1,0 +1,692 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="light" data-bs-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Du lịch Trà Vinh — khám phá vùng đất ven biển đồng bằng sông Cửu Long với văn hoá Khmer đậm đà, thiên nhiên xanh mát và ẩm thực độc đáo." />
+  <meta name="theme-color" content="#003f7a" />
+  
+  <!-- Open Graph / Facebook / Zalo -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Du lịch Trà Vinh · Khám Phá Vùng Đất Kỳ Diệu" />
+  <meta property="og:description" content="Du lịch Trà Vinh — khám phá vùng đất ven biển đồng bằng sông Cửu Long với văn hoá Khmer đậm đà, thiên nhiên xanh mát và ẩm thực độc đáo." />
+  <meta property="og:image" content="assets/images/header-bg.jpg" />
+
+  <title>Du lịch Trà Vinh · Khám Phá Vùng Đất Kỳ Diệu</title>
+  
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌴</text></svg>" />
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,600;0,700;1,600;1,700&family=Be+Vietnam+Pro:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="assets/css/style.css?v=5" />
+</head>
+<body>
+<!-- ===== PRELOADER ===== -->
+<div class="preloader" id="preloader">
+  <div class="loader-spinner"></div>
+</div>
+
+<!-- Thanh tiến trình cuộn -->
+<div class="scroll-progress" id="scrollProgress"></div>
+
+
+
+<!-- ===== NAVBAR ===== -->
+<nav class="navbar navbar-expand-lg fixed-top" id="navbar">
+  <div class="container-fluid px-lg-4">
+    <a class="navbar-brand d-flex align-items-center gap-2" href="#top">
+      <span class="leaf">✈️</span> Du lịch Trà Vinh
+    </a>
+
+    <div class="d-flex align-items-center gap-2 order-lg-2">
+      <button class="btn-icon" id="themeToggle" type="button" aria-label="Chuyển chế độ sáng/tối">🌙</button>
+      <button class="navbar-toggler border-0 p-0" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Mở menu">
+        <span class="btn-icon"><i class="bi bi-list"></i></span>
+      </button>
+    </div>
+
+    <div class="collapse navbar-collapse order-lg-1" id="navMenu">
+      <ul class="navbar-nav ms-auto me-lg-3 gap-lg-1">
+        <li class="nav-item"><a class="nav-link" href="index.html">Giới thiệu</a></li>
+        <li class="nav-item"><a class="nav-link" href="diadanh.html">Địa danh</a></li>
+        <li class="nav-item"><a class="nav-link" href="dacsan.html">Đặc sản</a></li>
+        <li class="nav-item"><a class="nav-link" href="lehoi.html">Lễ hội</a></li>
+        <li class="nav-item"><a class="nav-link" href="bando.html">Bản đồ</a></li>
+        <li class="nav-item"><a class="nav-link" href="tour.html">Tour</a></li>
+        <li class="nav-item"><a class="nav-link" href="kehoach.html">Kế hoạch</a></li>
+        <li class="nav-item"><a class="nav-link" href="toi.html">Tài khoản</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- ═══════════════════════════════════════════════════════════
+     HERO — Full-screen hero with animated bg slideshow
+     ═══════════════════════════════════════════════════════════ -->
+<header class="custom-slider" id="top">
+  <!-- Cấu trúc List ảnh nền và nội dung -->
+  <div class="slider-list" id="sliderList">
+    <!-- Slide 1 -->
+    <div class="slide-item active">
+      <img src="assets/images/header-bg.jpg" class="slide-bg" alt="Ao Bà Om">
+      <div class="slide-overlay"></div>
+      <div class="slide-content container">
+        <div class="slide-location"><i class="bi bi-geo-alt-fill"></i> TP. Trà Vinh</div>
+        <h1 class="slide-title">AO BÀ OM</h1>
+        <p class="slide-desc">Danh thắng cấp quốc gia với không gian tĩnh lặng, mặt nước trong xanh bao quanh bởi những cây cổ thụ hàng trăm năm tuổi kỳ vĩ.</p>
+        <div class="slide-btn mt-4">
+          <a href="diadanh.html" class="btn btn-light btn-lg fw-bold rounded-pill px-4">Explore</a>
+        </div>
+      </div>
+    </div>
+    <!-- Slide 2 -->
+    <div class="slide-item">
+      <img src="assets/images/badong1.jpg" class="slide-bg" alt="Biển Ba Động">
+      <div class="slide-overlay"></div>
+      <div class="slide-content container">
+        <div class="slide-location"><i class="bi bi-geo-alt-fill"></i> Duyên Hải</div>
+        <h1 class="slide-title">BIỂN BA ĐỘNG</h1>
+        <p class="slide-desc">Đường bờ biển dài hoang sơ với hàng phi lao xanh ngắt. Lắng nghe tiếng sóng vỗ và thưởng thức hải sản tươi ngon mang đậm hương vị miền biển.</p>
+        <div class="slide-btn mt-4">
+          <a href="diadanh.html" class="btn btn-light btn-lg fw-bold rounded-pill px-4">Explore</a>
+        </div>
+      </div>
+    </div>
+    <!-- Slide 3 -->
+    <div class="slide-item">
+      <img src="assets/images/tanquy1.jpg" class="slide-bg" alt="Cù lao Tân Quy">
+      <div class="slide-overlay"></div>
+      <div class="slide-content container">
+        <div class="slide-location"><i class="bi bi-geo-alt-fill"></i> Càng Long</div>
+        <h1 class="slide-title">CÙ LAO TÂN QUY</h1>
+        <p class="slide-desc">Khám phá miệt vườn trĩu quả giữa dòng sông Hậu. Trải nghiệm không gian sinh thái xanh mát, yên bình và mộc mạc của miền Tây.</p>
+        <div class="slide-btn mt-4">
+          <a href="diadanh.html" class="btn btn-light btn-lg fw-bold rounded-pill px-4">Explore</a>
+        </div>
+      </div>
+    </div>
+    <!-- Slide 4 -->
+    <div class="slide-item">
+      <img src="assets/images/chuaang1.jpg" class="slide-bg" alt="Chùa Âng">
+      <div class="slide-overlay"></div>
+      <div class="slide-content container">
+        <div class="slide-location"><i class="bi bi-geo-alt-fill"></i> Phường 8</div>
+        <h1 class="slide-title">CHÙA ÂNG</h1>
+        <p class="slide-desc">Ngôi chùa Khmer cổ kính bậc nhất với kiến trúc Angkor lộng lẫy sơn son thiếp vàng, lưu giữ giá trị nghệ thuật đặc sắc qua nhiều thế kỷ.</p>
+        <div class="slide-btn mt-4">
+          <a href="diadanh.html" class="btn btn-light btn-lg fw-bold rounded-pill px-4">Explore</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Cấu trúc Khay Thumbnail -->
+  <div class="slider-thumbnails" id="sliderThumbnails">
+    <div class="thumb-item" data-index="1">
+      <img src="assets/images/badong1.jpg" alt="Thumb">
+      <div class="thumb-content">
+        <div class="thumb-title">Biển Ba Động</div>
+        <div class="thumb-desc">Duyên Hải</div>
+      </div>
+    </div>
+    <div class="thumb-item" data-index="2">
+      <img src="assets/images/tanquy1.jpg" alt="Thumb">
+      <div class="thumb-content">
+        <div class="thumb-title">Cù lao Tân Quy</div>
+        <div class="thumb-desc">Càng Long</div>
+      </div>
+    </div>
+    <div class="thumb-item" data-index="3">
+      <img src="assets/images/chuaang1.jpg" alt="Thumb">
+      <div class="thumb-content">
+        <div class="thumb-title">Chùa Âng</div>
+        <div class="thumb-desc">Phường 8</div>
+      </div>
+    </div>
+    <div class="thumb-item" data-index="0">
+      <img src="assets/images/header-bg.jpg" alt="Thumb">
+      <div class="thumb-content">
+        <div class="thumb-title">Ao Bà Om</div>
+        <div class="thumb-desc">TP. Trà Vinh</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Nút điều hướng & controls -->
+  <div class="slider-controls">
+    <button class="slider-btn" id="prevSlide"><i class="bi bi-chevron-left"></i></button>
+    <button class="slider-btn play-btn" id="playPauseSlide"><i class="bi bi-pause-fill"></i></button>
+    <button class="slider-btn" id="nextSlide"><i class="bi bi-chevron-right"></i></button>
+  </div>
+</header>
+
+
+<!-- ═══════════════════════════════════════════════════════════
+     GIỚI THIỆU — Storytelling
+     ═══════════════════════════════════════════════════════════ -->
+<section id="intro" class="section">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="section-tag">Về vùng đất</span>
+      <h2 class="section-title">Trà Vinh — <span class="accent">Thành phố trong rừng</span></h2>
+      <div class="section-divider"></div>
+      <p class="section-desc">Khác với sự nhộn nhịp của các đô thị lớn, Trà Vinh mang trong mình vẻ đẹp an yên, rợp bóng cây xanh cổ thụ — nơi dòng sông Cổ Chiên và sông Hậu ôm ấp hai bên bờ.</p>
+    </div>
+
+    <!-- Modern Story Row 1 -->
+    <div class="row align-items-center mb-5 reveal modern-story-wrapper">
+      <div class="col-lg-5 order-lg-1 mb-4 mb-lg-0 z-1">
+        <div class="modern-story-card ms-lg-n5">
+          <h3 class="modern-story-title">Vùng đất giao thoa ba nền văn hoá</h3>
+          <p class="modern-story-text"><strong>Trà Vinh</strong> là một viên ngọc tĩnh lặng nép mình bên bờ biển Đông, thuộc vùng Đồng bằng sông Cửu Long. Với diện tích <strong>2.358 km²</strong>, đây là nơi giao thoa tuyệt đẹp giữa ba nền văn hoá <strong>Kinh — Khmer — Hoa</strong>, tạo nên bản sắc độc đáo không nơi nào có được.</p>
+          <p class="modern-story-text mb-0">Điểm nhấn đặc biệt nhất chính là cộng đồng người <strong>Khmer</strong> với hơn <strong>140 ngôi chùa</strong> kiến trúc tinh xảo, cùng những lễ hội rực rỡ sắc màu như <em>Chôl Chnăm Thmây</em> và <em>Ok Om Bok</em>.</p>
+        </div>
+      </div>
+      <div class="col-lg-7 order-lg-0">
+        <div class="modern-story-img">
+          <img src="assets/images/gallery1.jpg" alt="Vùng đất giao thoa" loading="lazy">
+        </div>
+      </div>
+    </div>
+
+    <!-- Modern Story Row 2 -->
+    <div class="row align-items-center reveal modern-story-wrapper mt-lg-5">
+      <div class="col-lg-7 order-lg-1">
+        <div class="modern-story-img img-right">
+          <img src="assets/images/conchim1.jpg" alt="Du lịch sinh thái Cồn Chim" loading="lazy">
+        </div>
+      </div>
+      <div class="col-lg-5 order-lg-0 mb-4 mb-lg-0 z-1">
+        <div class="modern-story-card me-lg-n5">
+          <h3 class="modern-story-title">Du lịch sinh thái "Thuận thiên"</h3>
+          <p class="modern-story-text">Trà Vinh nổi bật với mô hình du lịch sinh thái cộng đồng thuận tự nhiên, tiêu biểu là <strong>Cồn Chim</strong>. Du khách có cơ hội trải nghiệm "sống chậm": đạp xe thong dong dưới bóng dừa, thưởng thức sương sâm vò tay, trà hoa đậu biếc.</p>
+          <p class="modern-story-text mb-0">Bên cạnh đó, <strong>Biển Ba Động</strong> mang nét đẹp hoang sơ với hàng phi lao xanh ngát rì rào trong gió, cùng những chiếc điện gió khổng lồ tạo nên bức tranh thiên nhiên tuyệt diệu.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════
+     ĐIỂM ĐẾN NỔI BẬT — Destination Showcase
+     ═══════════════════════════════════════════════════════════ -->
+<section id="destinations" class="section section-alt">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="section-tag">Điểm đến</span>
+      <h2 class="section-title">Những nơi <span class="accent">không thể bỏ lỡ</span></h2>
+      <div class="section-divider"></div>
+      <p class="section-desc">Từ những ngôi chùa cổ hàng trăm năm đến bãi biển hoang sơ và miệt vườn sông nước.</p>
+    </div>
+
+    <div class="row g-3 g-lg-4">
+      <!-- Big card left -->
+      <div class="col-md-6 reveal">
+        <a href="diadanh.html" class="text-decoration-none">
+          <div class="dest-card dest-big">
+            <img src="assets/images/aobaom1.jpg" alt="Ao Bà Om" loading="lazy">
+            <div class="dest-overlay">
+              <span class="dest-tag">📌 Di tích Quốc gia</span>
+              <h3 class="dest-name">Ao Bà Om</h3>
+              <p class="dest-desc">Danh thắng quốc gia với mặt nước tĩnh lặng và những hàng cây sao cổ thụ hàng trăm năm tuổi, gắn liền với truyền thuyết Khmer.</p>
+            </div>
+            <span class="dest-arrow"><i class="bi bi-arrow-up-right"></i></span>
+          </div>
+        </a>
+      </div>
+      <!-- 2 small cards right -->
+      <div class="col-md-6">
+        <div class="row g-3 g-lg-4">
+          <div class="col-12 reveal" style="transition-delay:0.1s;">
+            <a href="diadanh.html" class="text-decoration-none">
+              <div class="dest-card" style="height:230px;">
+                <img src="assets/images/chuaang1.jpg" alt="Chùa Âng" loading="lazy">
+                <div class="dest-overlay">
+                  <span class="dest-tag">🛕 Kiến trúc Khmer</span>
+                  <h3 class="dest-name">Chùa Âng</h3>
+                  <p class="dest-desc">Ngôi chùa cổ nhất Trà Vinh, khởi dựng từ thế kỷ IV với kiến trúc Nam Tông lộng lẫy.</p>
+                </div>
+                <span class="dest-arrow"><i class="bi bi-arrow-up-right"></i></span>
+              </div>
+            </a>
+          </div>
+          <div class="col-12 reveal" style="transition-delay:0.2s;">
+            <a href="diadanh.html" class="text-decoration-none">
+              <div class="dest-card" style="height:230px;">
+                <img src="assets/images/scraped_badong.jpg" alt="Biển Ba Động" loading="lazy">
+                <div class="dest-overlay">
+                  <span class="dest-tag">🌊 Biển hoang sơ</span>
+                  <h3 class="dest-name">Biển Ba Động</h3>
+                  <p class="dest-desc">Bờ cát dài hơn 7 km, hàng phi lao xanh mát và cánh đồng điện gió ấn tượng.</p>
+                </div>
+                <span class="dest-arrow"><i class="bi bi-arrow-up-right"></i></span>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Row 2: 3 cards -->
+    <div class="row g-3 g-lg-4 mt-2">
+      <div class="col-md-4 reveal" style="transition-delay:0.05s;">
+        <a href="diadanh.html" class="text-decoration-none">
+          <div class="dest-card" style="height:320px;">
+            <img src="assets/images/chuavamray1.jpg" alt="Chùa Vàm Ray" loading="lazy">
+            <div class="dest-overlay">
+              <span class="dest-tag">🕍 Lớn nhất VN</span>
+              <h3 class="dest-name">Chùa Vàm Ray</h3>
+              <p class="dest-desc">Ngôi chùa Nam Tông lớn nhất Việt Nam, tượng Phật nhập niết bàn dài 54m.</p>
+            </div>
+            <span class="dest-arrow"><i class="bi bi-arrow-up-right"></i></span>
+          </div>
+        </a>
+      </div>
+      <div class="col-md-4 reveal" style="transition-delay:0.15s;">
+        <a href="diadanh.html" class="text-decoration-none">
+          <div class="dest-card" style="height:320px;">
+            <img src="assets/images/conchim2.jpg" alt="Cồn Chim" loading="lazy">
+            <div class="dest-overlay">
+              <span class="dest-tag">🌿 Sinh thái cộng đồng</span>
+              <h3 class="dest-name">Cồn Chim</h3>
+              <p class="dest-desc">Du lịch sinh thái "thuận thiên" — đạp xe, chèo thuyền, trải nghiệm văn hoá bản địa.</p>
+            </div>
+            <span class="dest-arrow"><i class="bi bi-arrow-up-right"></i></span>
+          </div>
+        </a>
+      </div>
+      <div class="col-md-4 reveal" style="transition-delay:0.25s;">
+        <a href="diadanh.html" class="text-decoration-none">
+          <div class="dest-card" style="height:320px;">
+            <img src="assets/images/tanquy1.jpg" alt="Cù Lao Tân Quy" loading="lazy">
+            <div class="dest-overlay">
+              <span class="dest-tag">🛶 Miệt vườn sông nước</span>
+              <h3 class="dest-name">Cù Lao Tân Quy</h3>
+              <p class="dest-desc">Đảo nhỏ giữa sông Cổ Chiên với vườn trái cây, đờn ca tài tử Nam Bộ.</p>
+            </div>
+            <span class="dest-arrow"><i class="bi bi-arrow-up-right"></i></span>
+          </div>
+        </a>
+      </div>
+    </div>
+
+    <div class="text-center mt-5 reveal">
+      <a href="diadanh.html" class="btn btn-gold rounded-pill px-5 py-3 fw-bold">Xem tất cả điểm đến <i class="bi bi-arrow-right ms-2"></i></a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════
+     ẨM THỰC — Cuisine Showcase
+     ═══════════════════════════════════════════════════════════ -->
+<section id="cuisine" class="section">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="section-tag">Hương vị</span>
+      <h2 class="section-title">Ẩm thực <span class="accent">say đắm lòng người</span></h2>
+      <div class="section-divider"></div>
+      <p class="section-desc">Những món ăn mang đậm dấu ấn văn hoá Khmer — từ hương mắm bò hóc đến vị béo ngậy của dừa sáp Cầu Kè.</p>
+    </div>
+
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-3 reveal">
+        <a href="dacsan.html" class="text-decoration-none">
+          <div class="cuisine-card">
+            <div class="cuisine-img">
+              <img src="assets/images/bunnuoc1.jpg" alt="Bún nước lèo" loading="lazy">
+              <span class="cuisine-badge">⭐ Must-try</span>
+            </div>
+            <div class="cuisine-body">
+              <h3 class="cuisine-title">🍜 Bún Nước Lèo</h3>
+              <p class="cuisine-text">Đặc sản trứ danh với nước dùng đậm đà hương vị mắm bò hóc và hải sản tươi ngon.</p>
+            </div>
+          </div>
+        </a>
+      </div>
+      <div class="col-md-6 col-lg-3 reveal" style="transition-delay:0.1s;">
+        <a href="dacsan.html" class="text-decoration-none">
+          <div class="cuisine-card">
+            <div class="cuisine-img">
+              <img src="assets/images/duasap1.jpg" alt="Dừa sáp Cầu Kè" loading="lazy">
+              <span class="cuisine-badge">🥥 Độc quyền</span>
+            </div>
+            <div class="cuisine-body">
+              <h3 class="cuisine-title">🥥 Dừa Sáp Cầu Kè</h3>
+              <p class="cuisine-text">Loại dừa quý hiếm chỉ có ở Cầu Kè — cơm đặc sệt, mềm mịn như sáp, béo ngậy.</p>
+            </div>
+          </div>
+        </a>
+      </div>
+      <div class="col-md-6 col-lg-3 reveal" style="transition-delay:0.2s;">
+        <a href="dacsan.html" class="text-decoration-none">
+          <div class="cuisine-card">
+            <div class="cuisine-img">
+              <img src="assets/images/banhcanh1.jpg" alt="Bánh canh Bến Có" loading="lazy">
+              <span class="cuisine-badge">🥣 Nức tiếng</span>
+            </div>
+            <div class="cuisine-body">
+              <h3 class="cuisine-title">🥣 Bánh Canh Bến Có</h3>
+              <p class="cuisine-text">Sợi bánh thủ công to mập, dai mềm. Nước dùng ninh xương heo cho vị ngọt tự nhiên.</p>
+            </div>
+          </div>
+        </a>
+      </div>
+      <div class="col-md-6 col-lg-3 reveal" style="transition-delay:0.3s;">
+        <a href="dacsan.html" class="text-decoration-none">
+          <div class="cuisine-card">
+            <div class="cuisine-img">
+              <img src="assets/images/banhtet1.jpg" alt="Bánh tét Trà Cuôn" loading="lazy">
+              <span class="cuisine-badge">🟢 Quà tặng</span>
+            </div>
+            <div class="cuisine-body">
+              <h3 class="cuisine-title">🟢 Bánh Tét Trà Cuôn</h3>
+              <p class="cuisine-text">Nếp dẻo mịn, nhân đậu xanh thịt heo béo bùi — món quà Tết không thể thiếu.</p>
+            </div>
+          </div>
+        </a>
+      </div>
+    </div>
+
+    <div class="text-center mt-5 reveal">
+      <a href="dacsan.html" class="btn btn-gold rounded-pill px-5 py-3 fw-bold">Khám phá ẩm thực <i class="bi bi-arrow-right ms-2"></i></a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════
+     LỄ HỘI — Festival Cards
+     ═══════════════════════════════════════════════════════════ -->
+<section id="festivals" class="section section-alt">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="section-tag">Lễ hội</span>
+      <h2 class="section-title">Sắc màu <span class="accent">lễ hội truyền thống</span></h2>
+      <div class="section-divider"></div>
+      <p class="section-desc">Đắm mình trong không gian văn hoá đầy sắc màu của các dân tộc Kinh, Khmer, Hoa.</p>
+    </div>
+
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-3 reveal">
+        <a href="lehoi.html" class="text-decoration-none">
+          <div class="fest-card h-100">
+            <div class="fest-img">
+              <img src="assets/images/okombok1.jpg" alt="Lễ hội Ok Om Bok" loading="lazy">
+            </div>
+            <div class="fest-body">
+              <span class="fest-month">🗓️ Rằm tháng 10 ÂL</span>
+              <h3 class="fest-title">🌕 Lễ hội Ok Om Bok</h3>
+              <p class="fest-text">Lễ Cúng Trăng truyền thống của đồng bào Khmer, nổi bật với hội đua ghe Ngo sôi động trên sông.</p>
+            </div>
+          </div>
+        </a>
+      </div>
+      <div class="col-md-6 col-lg-3 reveal" style="transition-delay:0.1s;">
+        <a href="lehoi.html" class="text-decoration-none">
+          <div class="fest-card h-100">
+            <div class="fest-img">
+              <img src="assets/images/cholchnamthmay1.jpg" alt="Chôl Chnăm Thmây" loading="lazy">
+            </div>
+            <div class="fest-body">
+              <span class="fest-month">🗓️ Tháng 4 DL</span>
+              <h3 class="fest-title">💦 Chôl Chnăm Thmây</h3>
+              <p class="fest-text">Tết cổ truyền Khmer kéo dài 3 ngày với nghi thức tắm Phật, đắp núi cát cầu bình an.</p>
+            </div>
+          </div>
+        </a>
+      </div>
+      <div class="col-md-6 col-lg-3 reveal" style="transition-delay:0.2s;">
+        <a href="lehoi.html" class="text-decoration-none">
+          <div class="fest-card h-100">
+            <div class="fest-img">
+              <img src="assets/images/senenolta1.jpg" alt="Lễ Sene Dolta" loading="lazy">
+            </div>
+            <div class="fest-body">
+              <span class="fest-month">🗓️ Tháng 8 ÂL</span>
+              <h3 class="fest-title">🕯️ Lễ Sene Dolta</h3>
+              <p class="fest-text">Lễ cúng ông bà của người Khmer — dịp con cháu tưởng nhớ và dâng cơm lên chùa.</p>
+            </div>
+          </div>
+        </a>
+      </div>
+      <div class="col-md-6 col-lg-3 reveal" style="transition-delay:0.3s;">
+        <a href="lehoi.html" class="text-decoration-none">
+          <div class="fest-card h-100">
+            <div class="fest-img">
+              <img src="assets/images/vulan1.jpg" alt="Vu Lan Thắng Hội" loading="lazy">
+            </div>
+            <div class="fest-body">
+              <span class="fest-month">🗓️ Cầu Ngang</span>
+              <h3 class="fest-title">🏮 Vu Lan Thắng Hội</h3>
+              <p class="fest-text">Văn hoá người Hoa với múa lân sư rồng, rước kiệu và nghệ thuật hoá trang cầu kỳ.</p>
+            </div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════
+     GALLERY — Masonry photo grid
+     ═══════════════════════════════════════════════════════════ -->
+<section id="gallery" class="section">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="section-tag">Thư viện ảnh</span>
+      <h2 class="section-title">Trà Vinh <span class="accent">qua ống kính</span></h2>
+      <div class="section-divider"></div>
+    </div>
+
+    <div class="gallery-masonry reveal">
+      <div class="gal-item">
+        <img src="assets/images/gallery4.jpg" alt="Chùa Khmer" loading="lazy">
+        <span class="gal-label">Kiến trúc chùa Khmer</span>
+      </div>
+      <div class="gal-item">
+        <img src="assets/images/chuaongmet2.jpg" alt="Chùa Ông Mẹt" loading="lazy">
+        <span class="gal-label">Chùa Ông Mẹt</span>
+      </div>
+      <div class="gal-item">
+        <img src="assets/images/gallery5.jpg" alt="Phong cảnh Trà Vinh" loading="lazy">
+        <span class="gal-label">Phong cảnh Trà Vinh</span>
+      </div>
+      <div class="gal-item">
+        <img src="assets/images/chuahang3.jpg" alt="Chùa Hang" loading="lazy">
+        <span class="gal-label">Chùa Hang (Kompông Chrây)</span>
+      </div>
+      <div class="gal-item">
+        <img src="assets/images/gallery6.jpg" alt="Sông nước miệt vườn" loading="lazy">
+        <span class="gal-label">Sông nước miệt vườn</span>
+      </div>
+      <div class="gal-item">
+        <img src="assets/images/dentho1.jpg" alt="Đền thờ Bác Hồ" loading="lazy">
+        <span class="gal-label">Đền thờ Bác Hồ</span>
+      </div>
+      <div class="gal-item">
+        <img src="assets/images/phuocminhcung1.jpg" alt="Phước Minh Cung" loading="lazy">
+        <span class="gal-label">Phước Minh Cung</span>
+      </div>
+      <div class="gal-item">
+        <img src="assets/images/gallery3.jpg" alt="Kiến trúc truyền thống" loading="lazy">
+        <span class="gal-label">Kiến trúc truyền thống</span>
+      </div>
+      <div class="gal-item">
+        <img src="assets/images/badong1.jpg" alt="Biển Ba Động" loading="lazy">
+        <span class="gal-label">Biển Ba Động</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════
+     CTA BANNER — Trip Planner
+     ═══════════════════════════════════════════════════════════ -->
+<section class="section section-alt">
+  <div class="container">
+    <div class="cta-banner reveal">
+      <div class="row align-items-center">
+        <div class="col-lg-7">
+          <h2 class="cta-title">Sẵn sàng khám phá<br>Trà Vinh?</h2>
+          <p class="cta-desc">Lập kế hoạch chuyến đi hoàn hảo — chọn số ngày, sở thích và nhận lịch trình chi tiết cùng ước tính chi phí chỉ trong 30 giây.</p>
+          <a href="kehoach.html" class="btn-cta">📋 Lập kế hoạch ngay <i class="bi bi-arrow-right ms-2"></i></a>
+        </div>
+        <div class="col-lg-5 d-none d-lg-block text-end" style="position:relative; z-index:1;">
+          <div class="row g-3">
+            <div class="col-6">
+              <div class="stat-glass" style="background:rgba(255,255,255,0.1); border-color:rgba(255,255,255,0.15);">
+                <div class="stat-num" style="-webkit-text-fill-color:#fff; font-size:2rem;">1–3</div>
+                <div class="stat-text" style="color:rgba(255,255,255,0.7);">Ngày du lịch</div>
+              </div>
+            </div>
+            <div class="col-6">
+              <div class="stat-glass" style="background:rgba(255,255,255,0.1); border-color:rgba(255,255,255,0.15);">
+                <div class="stat-num" style="-webkit-text-fill-color:#fff; font-size:2rem;">4</div>
+                <div class="stat-text" style="color:rgba(255,255,255,0.7);">Chủ đề trải nghiệm</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════
+     TẠI SAO CHỌN TRÀ VINH — Features
+     ═══════════════════════════════════════════════════════════ -->
+<section id="features" class="section">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="section-tag">Trải nghiệm</span>
+      <h2 class="section-title">Tại sao chọn <span class="accent">Trà Vinh?</span></h2>
+      <div class="section-divider"></div>
+    </div>
+    
+    <div class="row g-4 mt-2">
+      <div class="col-md-4">
+        <div class="feature-box reveal h-100">
+          <div class="feature-icon">🌿</div>
+          <h3 class="feature-title">Thiên nhiên xanh mát</h3>
+          <p class="feature-desc">Không khí trong lành, những con đường rợp bóng cây cổ thụ hàng trăm năm tuổi mang lại cảm giác bình yên hiếm có.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="feature-box reveal h-100">
+          <div class="feature-icon">🛕</div>
+          <h3 class="feature-title">Văn hoá độc đáo</h3>
+          <p class="feature-desc">Chiêm ngưỡng hàng trăm ngôi chùa Khmer lộng lẫy và đắm mình trong các lễ hội truyền thống rực rỡ sắc màu.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="feature-box reveal h-100">
+          <div class="feature-icon">🍜</div>
+          <h3 class="feature-title">Ẩm thực say đắm</h3>
+          <p class="feature-desc">Thưởng thức bún nước lèo đậm đà, bánh canh Bến Có nức tiếng hay vị ngọt ngào của dừa sáp Cầu Kè.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+  <div class="container">
+    <div class="row g-4 footer-top reveal">
+      <div class="col-lg-4 col-md-6 footer-about">
+        <div class="footer-brand">✈️ Du lịch <span class="accent">Trà Vinh</span></div>
+        <p class="mt-3">Du lịch Trà Vinh — khám phá vùng đất ven biển đồng bằng sông Cửu Long với văn hoá Khmer đậm đà, thiên nhiên xanh mát và ẩm thực độc đáo. Nơi giao thoa tuyệt đẹp giữa ba nền văn hoá Kinh — Khmer — Hoa.</p>
+        <div class="footer-social mt-4">
+          <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+          <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+          <a href="#" aria-label="Youtube"><i class="bi bi-youtube"></i></a>
+          <a href="#" aria-label="Tiktok"><i class="bi bi-tiktok"></i></a>
+        </div>
+      </div>
+      
+      <div class="col-lg-2 col-md-6 footer-links">
+        <h4 class="footer-title">Khám phá</h4>
+        <ul class="list-unstyled mt-3">
+          <li><a href="diadanh.html">Địa danh nổi bật</a></li>
+          <li><a href="dacsan.html">Đặc sản ẩm thực</a></li>
+          <li><a href="lehoi.html">Lễ hội văn hoá</a></li>
+          <li><a href="bando.html">Bản đồ du lịch</a></li>
+        </ul>
+      </div>
+
+      <div class="col-lg-2 col-md-6 footer-links">
+        <h4 class="footer-title">Thông tin</h4>
+        <ul class="list-unstyled mt-3">
+          <li><a href="kehoach.html">Kế hoạch du lịch</a></li>
+          <li><a href="#">Homestay & Khách sạn</a></li>
+          <li><a href="#">Liên hệ hỗ trợ</a></li>
+        </ul>
+      </div>
+
+      <div class="col-lg-4 col-md-6 footer-newsletter">
+        <h4 class="footer-title">Nhận cẩm nang miễn phí</h4>
+        <p class="mt-3">Đăng ký email để nhận ngay bộ cẩm nang du lịch Trà Vinh 2026 chi tiết nhất.</p>
+        <form class="newsletter-form mt-3 d-flex" onsubmit="event.preventDefault(); alert('Cảm ơn bạn đã đăng ký!');">
+          <input type="email" class="form-control" placeholder="Email của bạn..." required>
+          <button class="btn btn-primary" type="submit">Gửi</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="footer-bottom mt-5 reveal">
+      <div class="footer-divider"></div>
+      <div class="row align-items-center">
+        <div class="col-md-6 text-center text-md-start">
+          <p class="footer-note mb-0">© 2026 · Đồ án Thiết kế Web · Sinh viên thực hiện</p>
+        </div>
+        <div class="col-md-6 text-center text-md-end mt-3 mt-md-0">
+          <div class="footer-legal">
+            <a href="#">Chính sách bảo mật</a>
+            <span class="mx-2 text-muted">|</span>
+            <a href="#">Điều khoản sử dụng</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- Nút nổi -->
+
+<button class="fab top-btn" id="topBtn" type="button" aria-label="Lên đầu trang">
+  <i class="bi bi-arrow-up"></i>
+</button>
+
+<!-- Scripts -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/script.js"></script>
+
+<!-- Particles generator -->
+<script>
+(function() {
+  const container = document.getElementById('particles');
+  if (!container) return;
+  for (let i = 0; i < 20; i++) {
+    const span = document.createElement('span');
+    span.style.left = Math.random() * 100 + '%';
+    span.style.width = (Math.random() * 6 + 3) + 'px';
+    span.style.height = span.style.width;
+    span.style.animationDuration = (Math.random() * 15 + 10) + 's';
+    span.style.animationDelay = (Math.random() * 10) + 's';
+    container.appendChild(span);
+  }
+})();
+</script>
+<script src="assets/js/slider.js"></script>
+</body>
+</html>

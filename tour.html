@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="light" data-bs-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Các gói Tour du lịch Trà Vinh trọn gói, hấp dẫn. Khám phá văn hóa Khmer, du lịch sinh thái Cồn Chim, Cù lao Tân Quy." />
+  <meta name="theme-color" content="#0c2d48" />
+  <title>Tour Du Lịch · Du lịch Trà Vinh</title>
+  
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌴</text></svg>" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,600;0,700;1,600;1,700&family=Be+Vietnam+Pro:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css?v=5" />
+  <style>
+    .tour-hero {
+      padding: 160px 0 80px;
+      background: var(--grad-brand);
+      color: #fff;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .tour-card {
+      background: var(--surface);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      transition: all 0.4s var(--ease);
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+    }
+    .tour-card:hover {
+      transform: translateY(-8px);
+      box-shadow: var(--shadow-lg);
+    }
+    .tour-img {
+      position: relative;
+      aspect-ratio: 16/9;
+      overflow: hidden;
+    }
+    .tour-img img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.6s var(--ease);
+    }
+    .tour-card:hover .tour-img img {
+      transform: scale(1.05);
+    }
+    .tour-price {
+      position: absolute;
+      top: 15px;
+      right: 15px;
+      background: var(--gold);
+      color: var(--green-dark);
+      padding: 8px 16px;
+      border-radius: 20px;
+      font-weight: 700;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    }
+    .tour-content {
+      padding: 24px;
+      flex-grow: 1;
+      display: flex;
+      flex-direction: column;
+    }
+    .tour-title {
+      font-family: 'Lora', serif;
+      font-size: 1.4rem;
+      font-weight: 700;
+      margin-bottom: 12px;
+      color: var(--text);
+    }
+    .tour-desc {
+      color: var(--text-mid);
+      font-size: 0.95rem;
+      line-height: 1.6;
+      margin-bottom: 20px;
+      flex-grow: 1;
+    }
+    .tour-meta {
+      display: flex;
+      gap: 15px;
+      margin-bottom: 20px;
+      padding-top: 15px;
+      border-top: 1px solid var(--border);
+      color: var(--text-mid);
+      font-size: 0.85rem;
+    }
+    .tour-meta i {
+      color: var(--gold);
+      margin-right: 5px;
+    }
+    .btn-book {
+      width: 100%;
+      background: transparent;
+      border: 2px solid var(--gold);
+      color: var(--gold);
+      padding: 12px;
+      border-radius: 8px;
+      font-weight: 600;
+      transition: all 0.3s var(--ease);
+    }
+    .btn-book:hover {
+      background: var(--gold);
+      color: var(--green-dark);
+    }
+  </style>
+</head>
+<body>
+<!-- ===== PRELOADER ===== -->
+<div class="preloader" id="preloader">
+  <div class="loader-spinner"></div>
+</div>
+<div class="scroll-progress" id="scrollProgress"></div>
+
+<!-- ===== NAVBAR ===== -->
+<nav class="navbar navbar-expand-lg fixed-top" id="navbar">
+  <div class="container-fluid px-lg-4">
+    <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+      <span class="leaf">✈️</span> Du lịch Trà Vinh
+    </a>
+    <div class="d-flex align-items-center gap-2 order-lg-2">
+      <button class="btn-icon" id="themeToggle" type="button" aria-label="Chuyển chế độ sáng/tối">🌙</button>
+      <button class="navbar-toggler border-0 p-0" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="btn-icon"><i class="bi bi-list"></i></span>
+      </button>
+    </div>
+    <div class="collapse navbar-collapse order-lg-1" id="navMenu">
+      <ul class="navbar-nav ms-auto me-lg-3 gap-lg-1">
+        <li class="nav-item"><a class="nav-link" href="index.html">Giới thiệu</a></li>
+        <li class="nav-item"><a class="nav-link" href="diadanh.html">Địa danh</a></li>
+        <li class="nav-item"><a class="nav-link" href="dacsan.html">Đặc sản</a></li>
+        <li class="nav-item"><a class="nav-link" href="lehoi.html">Lễ hội</a></li>
+        <li class="nav-item"><a class="nav-link" href="bando.html">Bản đồ</a></li>
+        <li class="nav-item"><a class="nav-link active" href="tour.html">Tour</a></li>
+        <li class="nav-item"><a class="nav-link" href="kehoach.html">Kế hoạch</a></li>
+        <li class="nav-item"><a class="nav-link" href="toi.html">Tài khoản</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- ===== HERO ===== -->
+<header class="tour-hero" style="background: none;">
+  <div class="hero-bg" id="heroBg"></div>
+  <div class="hero-overlay" style="background: linear-gradient(180deg, rgba(0,63,122,0.4), rgba(0,63,122,0.9));"></div>
+  <div class="container relative z-index-2">
+    <h1 class="display-4 fw-bold mb-3 font-lora">Các Gói Tour Nổi Bật</h1>
+    <p class="lead" style="color:rgba(255,255,255,0.85); max-width:600px; margin:0 auto;">Khám phá vùng đất Trà Vinh trọn vẹn với các gói tour được thiết kế chuyên biệt, tiết kiệm và an toàn.</p>
+  </div>
+</header>
+
+<!-- ===== TOUR LIST ===== -->
+<section class="section">
+  <div class="container" id="tourContainer">
+    <div class="row g-4" id="tourGrid">
+      <!-- Dữ liệu tour sẽ được render tại đây -->
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+  <div class="container">
+    <div class="row g-4 footer-top reveal">
+      <div class="col-lg-4 col-md-6 footer-about">
+        <div class="footer-brand">✈️ Du lịch <span class="accent">Trà Vinh</span></div>
+        <p class="mt-3">Khám phá vùng đất ven biển đồng bằng sông Cửu Long với văn hoá Khmer đậm đà, thiên nhiên xanh mát và ẩm thực độc đáo.</p>
+      </div>
+      <div class="col-lg-2 col-md-6 footer-links">
+        <h4 class="footer-title">Khám phá</h4>
+        <ul class="list-unstyled mt-3">
+          <li><a href="diadanh.html">Địa danh nổi bật</a></li>
+          <li><a href="dacsan.html">Đặc sản ẩm thực</a></li>
+          <li><a href="lehoi.html">Lễ hội văn hoá</a></li>
+          <li><a href="tour.html">Tour trọn gói</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-2 col-md-6 footer-links">
+        <h4 class="footer-title">Thông tin</h4>
+        <ul class="list-unstyled mt-3">
+          <li><a href="kehoach.html">Kế hoạch du lịch</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom mt-5 reveal">
+      <div class="footer-divider"></div>
+      <p class="footer-note mb-0 text-center">© 2026 · Đồ án Thiết kế Web</p>
+    </div>
+  </div>
+</footer>
+
+<button class="fab top-btn" id="topBtn" type="button" aria-label="Lên đầu trang">
+  <i class="bi bi-arrow-up"></i>
+</button>
+
+<!-- ===== BOOKING MODAL ===== -->
+<div class="modal fade" id="bookModal" tabindex="-1" aria-labelledby="bookModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content" style="background: var(--surface); color: var(--text); border-radius: 16px; border: none; box-shadow: var(--shadow-lg);">
+      <div class="modal-header" style="border-bottom: 1px solid var(--border);">
+        <h5 class="modal-title fw-bold" id="bookModalLabel" style="color: var(--green-dark);">Đăng ký Tour</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body p-4">
+        <form id="bookForm">
+          <div class="mb-3">
+            <label class="form-label text-muted small fw-bold">Tour đã chọn</label>
+            <input type="text" class="form-control" id="bookTourName" readonly style="background: var(--surface-2); border-color: var(--border); color: var(--green-mid); font-weight: 600;">
+          </div>
+          <div class="row g-3 mb-3">
+            <div class="col-6">
+              <label class="form-label text-muted small fw-bold">Ngày khởi hành</label>
+              <input type="date" class="form-control" id="bookDate" required style="background: var(--surface-2); border-color: var(--border); color: var(--text);">
+            </div>
+            <div class="col-6">
+              <label class="form-label text-muted small fw-bold">Số lượng người</label>
+              <input type="number" class="form-control" id="bookPax" min="1" value="1" required style="background: var(--surface-2); border-color: var(--border); color: var(--text);">
+            </div>
+          </div>
+          <div class="mb-3">
+            <label class="form-label text-muted small fw-bold">Ghi chú thêm</label>
+            <textarea class="form-control" id="bookNote" rows="3" placeholder="Yêu cầu đặc biệt, dị ứng thức ăn..." style="background: var(--surface-2); border-color: var(--border); color: var(--text);"></textarea>
+          </div>
+        </form>
+      </div>
+      <div class="modal-footer" style="border-top: 1px solid var(--border);">
+        <button type="button" class="btn btn-light" data-bs-dismiss="modal" style="border-radius: 10px;">Hủy bỏ</button>
+        <button type="button" class="btn btn-primary" id="btnSubmitBook" style="background: var(--grad-accent); border: none; border-radius: 10px; font-weight: 600; padding: 8px 20px;">Gửi yêu cầu</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/tour_data.js"></script>
+<script src="assets/js/script.js"></script>
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+    const grid = document.getElementById("tourGrid");
+    if (window.TOUR_DATA && window.TOUR_DATA.length > 0) {
+      grid.innerHTML = window.TOUR_DATA.map(tour => `
+        <div class="col-md-6 col-lg-4 reveal">
+          <div class="tour-card">
+            <div class="tour-img">
+              <img src="${tour.image}" alt="${tour.title}" loading="lazy">
+              <span class="tour-price">${tour.price}</span>
+            </div>
+            <div class="tour-content">
+              <h3 class="tour-title">${tour.title}</h3>
+              <p class="tour-desc">${tour.description}</p>
+              <div class="tour-meta">
+                <span><i class="bi bi-clock"></i> 1 - 2 Ngày</span>
+                <span><i class="bi bi-people"></i> Nhóm 4+ người</span>
+              </div>
+              <button class="btn-book" onclick="openBookModal('${tour.title}')">Đặt Tour Ngay</button>
+            </div>
+          </div>
+        </div>
+      `).join('');
+      
+      // Kích hoạt lại reveal animation
+      if (typeof initReveal === 'function') initReveal();
+    } else {
+      grid.innerHTML = '<div class="col-12 text-center text-muted py-5">Đang cập nhật dữ liệu tour...</div>';
+    }
+  });
+
+  // Mở modal đặt tour
+  let bookModal;
+  function openBookModal(tourName) {
+    if (!bookModal) bookModal = new bootstrap.Modal(document.getElementById('bookModal'));
+    document.getElementById('bookTourName').value = tourName;
+    document.getElementById('bookDate').value = '';
+    document.getElementById('bookPax').value = '1';
+    document.getElementById('bookNote').value = '';
+    bookModal.show();
+  }
+
+  // Xử lý gửi form
+  document.getElementById('btnSubmitBook').addEventListener('click', () => {
+    const date = document.getElementById('bookDate').value;
+    const pax = document.getElementById('bookPax').value;
+    
+    if (!date) {
+      alert('Vui lòng chọn ngày khởi hành!');
+      return;
+    }
+    
+    alert(`Cảm ơn bạn đã đăng ký!\nYêu cầu đặt tour của bạn vào ngày ${date} cho ${pax} người đã được ghi nhận. Chúng tôi sẽ liên hệ sớm nhất.`);
+    bookModal.hide();
+  });
+</script>
+</body>
+</html>
